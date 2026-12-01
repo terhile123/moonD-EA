@@ -7,7 +7,7 @@ type PlanView = 'schedule' | 'included';
 
 const INSTANT_DELIVERY_ITEMS = [
   'Compiled MoonD EA (.ex5) native MetaTrader 5 file',
-  'Automatic license provisioning right after $40 checkout',
+  'Automatic license provisioning right after $48 checkout',
   'Calibrated XAUUSD (Gold) breakout preset file',
   'Step-by-step MT5 terminal & VPS deployment manual',
   'Pre-configured Stop Loss & Take Profit risk templates',
@@ -29,13 +29,13 @@ export function PricingSection() {
               03. Licensing &amp; Installment Structure
             </p>
             <h2 className="mt-3 font-display text-3xl font-semibold tracking-tight text-[#ECEEF2] text-balance sm:text-4xl">
-              Start Today for $40. Receive MoonD EA Automatically.
+              Start Today for $48. Receive MoonD EA Automatically.
             </h2>
             <p className="mt-4 text-base leading-relaxed text-[#A1A7B5]">
-              Instead of paying the standard $120 license fee upfront, MoonD EA is structured across
-              three straightforward monthly installments. Your $40 first payment unlocks automatic
-              delivery immediately—deploy on your MT5 terminal today, then settle $40 next month
-              and $20 in your final month.
+              Instead of paying the full $120 license fee upfront, MoonD EA is structured across
+              three straightforward monthly payments. Your $48 first payment unlocks automatic
+              delivery immediately—deploy on your MT5 terminal today, pay $48 next month, and settle
+              the final $24 balance in month three.
             </p>
 
             {/* Interactive Tab Switcher */}
@@ -93,7 +93,7 @@ export function PricingSection() {
             ) : (
               <div className="mt-6 rounded-md border border-white/10 bg-[#111318] p-6">
                 <h3 className="font-display text-base font-semibold text-[#ECEEF2]">
-                  Automated Delivery Upon $40 Checkout
+                  Automated Delivery Upon $48 Checkout
                 </h3>
                 <p className="mt-1.5 text-sm text-[#A1A7B5]">
                   Every item below is provisioned automatically after your first installment clears.
@@ -126,12 +126,12 @@ export function PricingSection() {
                   </h3>
                 </div>
                 <div className="text-right">
-                  <span className="block text-xs text-[#949AA8] line-through font-mono-tabular">
-                    $120 Standard License
+                  <span className="block text-xs text-[#949AA8] font-mono-tabular">
+                    $120 Total License
                   </span>
                   <div className="mt-0.5 flex items-baseline justify-end gap-1.5">
                     <span className="font-mono-tabular text-4xl font-semibold text-[#ECEEF2]">
-                      $40
+                      $48
                     </span>
                     <span className="text-sm text-[#A1A7B5]">due today</span>
                   </div>
@@ -150,18 +150,18 @@ export function PricingSection() {
                     <span className="font-medium text-[#ECEEF2]">Payment 1 (Today)</span>
                     <span className="text-[#C9A24D]">Automatic EA Access</span>
                     <span className="text-right font-mono-tabular font-semibold text-[#ECEEF2]">
-                      $40.00
+                      $48.00
                     </span>
                   </div>
                   <div className="grid grid-cols-3 items-center py-4">
                     <span className="text-[#D0D5DF]">Payment 2 (Month 2)</span>
                     <span className="text-[#A1A7B5]">License Continuity</span>
-                    <span className="text-right font-mono-tabular text-[#D0D5DF]">$40.00</span>
+                    <span className="text-right font-mono-tabular text-[#D0D5DF]">$48.00</span>
                   </div>
                   <div className="grid grid-cols-3 items-center py-4">
                     <span className="text-[#D0D5DF]">Payment 3 (Month 3)</span>
                     <span className="text-[#A1A7B5]">Final Balance Paid</span>
-                    <span className="text-right font-mono-tabular text-[#D0D5DF]">$20.00</span>
+                    <span className="text-right font-mono-tabular text-[#D0D5DF]">$24.00</span>
                   </div>
                 </div>
               </div>
@@ -203,13 +203,13 @@ export function PricingSection() {
                   rel="noopener noreferrer"
                   className="flex w-full items-center justify-center gap-2 rounded-md bg-[#C9A24D] px-6 py-4 text-base font-semibold text-[#0A0B0E] transition-colors duration-150 hover:bg-[#D8B461] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A24D]"
                 >
-                  <span>Complete $40 First Payment &amp; Get Instant Access</span>
+                  <span>Complete $48 First Payment &amp; Get Instant Access</span>
                   <ArrowUpRight className="h-5 w-5" aria-hidden="true" />
                 </a>
                 <div className="mt-3 flex items-center justify-center gap-2 text-xs text-[#949AA8]">
                   <Lock className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                   <span>
-                    Encrypted checkout · Immediate MoonD EA delivery upon first $40 installment
+                    Encrypted checkout · Immediate MoonD EA delivery upon first $48 installment
                   </span>
                 </div>
               </div>

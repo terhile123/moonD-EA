@@ -39,11 +39,15 @@ export default function App() {
                     and Stop Loss levels to every trade—with zero grid or martingale averaging.
                   </p>
                   <p className="mt-3 max-w-xl text-sm leading-relaxed text-[#949AA8]">
-                    Standard $120 license value, split into 3 transparent installments: pay{' '}
-                    <span className="font-mono-tabular font-medium text-[#ECEEF2]">$40 today</span>{' '}
-                    for automatic immediate EA access, followed by{' '}
-                    <span className="font-mono-tabular text-[#D0D5DF]">$40 next month</span> and{' '}
-                    <span className="font-mono-tabular text-[#D0D5DF]">$20 in month three</span>.
+                    Total license price is{' '}
+                    <span className="font-mono-tabular text-[#D0D5DF]">$120</span>, split into 3
+                    transparent payments: pay{' '}
+                    <span className="font-mono-tabular font-medium text-[#ECEEF2]">$48 today</span>{' '}
+                    for automatic immediate EA access,{' '}
+                    <span className="font-mono-tabular text-[#D0D5DF]">$48 next month</span>, and
+                    the{' '}
+                    <span className="font-mono-tabular text-[#D0D5DF]">$24 final balance</span> in
+                    month three.
                   </p>
 
                   <div className="mt-8 flex flex-wrap items-center gap-4">
@@ -53,7 +57,7 @@ export default function App() {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 rounded-md bg-[#C9A24D] px-6 py-3.5 text-sm font-semibold text-[#0A0B0E] whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-[#D8B461] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A24D]"
                     >
-                      <span>Get Instant Access for $40</span>
+                      <span>Get Instant Access for $48</span>
                       <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                     </a>
                     <a
@@ -114,7 +118,7 @@ export default function App() {
               <div className="bg-[#111318] p-5">
                 <span className="block text-xs text-[#949AA8]">Release Cap &amp; Entry</span>
                 <span className="mt-1.5 block font-mono-tabular text-base font-semibold text-[#C9A24D]">
-                  {TOTAL_LICENSES} Licenses · $40 Today
+                  {TOTAL_LICENSES} Licenses · $48 Today
                 </span>
               </div>
             </div>
@@ -252,7 +256,7 @@ export default function App() {
                       <div>
                         <span className="block text-[#949AA8]">Access Delivery</span>
                         <span className="mt-1 block font-medium text-[#C9A24D]">
-                          Instant Post-$40
+                          Instant Post-$48
                         </span>
                       </div>
                     </div>
@@ -320,7 +324,7 @@ export default function App() {
                 rel="noopener noreferrer"
                 className="font-medium text-[#C9A24D] hover:text-[#D8B461] transition-colors"
               >
-                Checkout ($40 First Payment)
+                Checkout ($48 First Payment)
               </a>
             </div>
           </div>

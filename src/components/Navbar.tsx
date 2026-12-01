@@ -47,7 +47,7 @@ export function Navbar() {
             rel="noopener noreferrer"
             className="hidden sm:inline-flex items-center gap-1.5 rounded-md bg-[#C9A24D] px-4 py-2 text-sm font-semibold text-[#0A0B0E] whitespace-nowrap shrink-0 transition-colors duration-150 hover:bg-[#D8B461] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#C9A24D]"
           >
-            <span>Start for $40</span>
+            <span>Start for $48</span>
             <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
           </a>
 
@@ -84,7 +84,7 @@ export function Navbar() {
               onClick={() => setMobileOpen(false)}
               className="mt-3 flex min-h-[44px] items-center justify-center gap-2 rounded-md bg-[#C9A24D] px-4 py-2.5 text-sm font-semibold text-[#0A0B0E]"
             >
-              <span>Start with $40 Today</span>
+              <span>Start with $48 Today</span>
               <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
             </a>
           </nav>

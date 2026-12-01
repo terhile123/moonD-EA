@@ -1,6 +1,6 @@
 {
   "name": "MoonD EA — XAUUSD Breakout Expert Advisor",
-  "description": "Automated Gold (XAUUSD) breakout trading Expert Advisor for MetaTrader 5 with fixed Take Profit and Stop Loss execution. Start immediately with a $40 first installment.",
+  "description": "Automated Gold (XAUUSD) breakout trading Expert Advisor for MetaTrader 5 with fixed Take Profit and Stop Loss execution. Start immediately with a $48 first installment.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

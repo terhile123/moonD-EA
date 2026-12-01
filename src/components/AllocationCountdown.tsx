@@ -106,7 +106,7 @@ export function AllocationCountdown({ variant = 'compact' }: AllocationCountdown
     {
       step: 'Stage 01 · Active Now',
       title: `${TOTAL_LICENSES} Licenses Released`,
-      detail: 'Installment window open at $40 initial payment with immediate EA dispatch.',
+      detail: '3-installment window open at $48 initial payment with immediate EA dispatch.',
       active: true,
     },
     {
@@ -117,8 +117,8 @@ export function AllocationCountdown({ variant = 'compact' }: AllocationCountdown
     },
     {
       step: 'Stage 03 · Post-Deadline',
-      title: 'Standard $120 Rate Applies',
-      detail: 'Any future availability reverts to single-payment $120 licensing.',
+      title: 'Full $120 Single Payment',
+      detail: 'Any future availability reverts to single-payment $120 licensing without split pay.',
       active: false,
     },
   ];

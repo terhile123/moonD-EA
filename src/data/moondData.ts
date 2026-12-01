@@ -1,4 +1,4 @@
-export const CHECKOUT_URL = 'https://share.google/teUnMVN8DxfmOUJBV';
+export const CHECKOUT_URL = 'https://nestuge.com/pr_mx4t7aq9o1z9hymjjrzf8xwzyyxqf';
 export const TOTAL_LICENSES = 30;
 
 export const IMAGES = {
@@ -19,15 +19,15 @@ export const INSTALLMENT_SCHEDULE: InstallmentStep[] = [
   {
     step: '01',
     timing: 'Today · Initial Checkout',
-    amount: '$40',
+    amount: '$48',
     title: 'Automatic Instant Access',
     detail:
-      'Immediately upon completing your $40 first payment, receive your compiled MoonD EA (.ex5) file, MT5 setup documentation, and active license access.',
+      'Immediately upon completing your $48 first payment, receive your compiled MoonD EA (.ex5) file, MT5 setup documentation, and active license access.',
   },
   {
     step: '02',
     timing: 'Month 2 · Day 30',
-    amount: '$40',
+    amount: '$48',
     title: 'Second Installment',
     detail:
       'Scheduled second payment keeps your MT5 license uninterrupted while you continue running the XAUUSD breakout system on live or funded accounts.',
@@ -35,10 +35,10 @@ export const INSTALLMENT_SCHEDULE: InstallmentStep[] = [
   {
     step: '03',
     timing: 'Month 3 · Day 60',
-    amount: '$20',
-    title: 'Final Installment & Full Completion',
+    amount: '$24',
+    title: 'Final Balance & Full Ownership',
     detail:
-      'Final $20 balance settles your installment schedule in full ($100 total across 3 installments vs. the $120 standard license price), with zero recurring subscription fees thereafter.',
+      'Final $24 balance completes your $120 license in full ($48 + $48 + $24 = $120), with zero recurring subscription fees thereafter.',
   },
 ];
 
@@ -109,7 +109,7 @@ export const COMPARISON_ROWS: ComparisonRow[] = [
   },
   {
     criterion: 'Upfront Cost to Start',
-    moond: '$40 First Installment (Instant Access)',
+    moond: '$48 First Installment (Instant Access)',
     typicalBots: '$250–$900 Full Upfront Payment',
   },
 ];
@@ -134,14 +134,14 @@ export const TRADER_REVIEWS: TraderReview[] = [
     role: 'Proprietary Desk Participant · London',
     tenure: 'MT5 Evaluation & Funded Accounts',
     quote:
-      'Most gold EAs fail prop firm daily drawdown rules because they hide behind martingale grids. MoonD EA places one clean breakout trade with predefined risk, and the $40 split entry let me validate it on my own terminal first.',
+      'Most gold EAs fail prop firm daily drawdown rules because they hide behind martingale grids. MoonD EA places one clean breakout trade with predefined risk, and the $48 split entry let me validate it on my own terminal first.',
   },
   {
     name: 'Marcus Chen',
     role: 'Systematic Trader · Singapore',
     tenure: 'MT5 VPS Deployment',
     quote:
-      'The installation took under ten minutes after the initial $40 checkout. Knowing the exact stop and target on every XAUUSD trigger gives me peace of mind when stepping away from the screen.',
+      'The installation took under ten minutes after the initial $48 checkout. Knowing the exact stop and target on every XAUUSD trigger gives me peace of mind when stepping away from the screen.',
   },
 ];
 
@@ -152,14 +152,14 @@ export interface FaqItem {
 
 export const FAQ_ITEMS: FaqItem[] = [
   {
-    question: 'How does automatic access work after the first $40 payment?',
+    question: 'How does automatic access work after the first $48 payment?',
     answer:
-      'Once you complete your initial $40 payment via the checkout link, the delivery system automatically dispatches your MoonD EA (.ex5) file, recommended XAUUSD preset configuration, and step-by-step MetaTrader 5 installation guide so you can deploy immediately.',
+      'Once you complete your initial $48 payment via the checkout link, the delivery system automatically dispatches your MoonD EA (.ex5) file, recommended XAUUSD preset configuration, and step-by-step MetaTrader 5 installation guide so you can deploy immediately.',
   },
   {
     question: 'How does the 3-installment payment structure work?',
     answer:
-      'Instead of paying the full $120 standard license price upfront, your access is split across three clear milestones: $40 today for immediate automatic access, $40 in Month 2, and a final $20 in Month 3. Once the third installment is settled, your license payments are complete with no ongoing monthly subscription.',
+      'Your $120 license is divided across three clear milestones: $48 today for immediate automatic access, $48 in Month 2, and the remaining $24 balance in Month 3 ($120 total). Once the final $24 balance is settled, your license payments are complete with no ongoing monthly subscription.',
   },
   {
     question: 'Does MoonD EA work on MetaTrader 4 or other pairs besides Gold?',
